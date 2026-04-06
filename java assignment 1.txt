@@ -1,0 +1,121 @@
+1. What is Java?
+Ans- Java is a high level object oriented programming language that is used to develop applications like moble apps,software.
+
+
+2. Is Java platform dependent or independent?
+Ans - Java is platform independent (write once run Anywhere.)
+
+3. What is JVM?
+ans- Jvm means (Java Virtual machine ) is a program that runs java bytecode and converts into machine code
+
+
+4. What is JDK and JRE?
+Ans - JDK(Jva Development kit) that is used to develop java  programs(includes compiler)
+      JRE(java runtime environment) it is used to run java program
+
+
+5. Why is Java called “Write Once, Run Anywhere”?
+ans -  because java code is compiled into bytecode which can run on any system with jvm
+
+
+6. What is a class in Java?
+Ans - a class is a blueprint that creates object.
+
+7. What is an object?
+Ans - an object is an instance of class
+
+8. What is the main method in Java?
+Ans- public static void main(String args[])
+
+
+9. What is the use of System.out.println()?
+Ans System.out.println() is used to print the output
+
+
+11. What are data types in Java?
+Ans - data types defines the type of value  a  variables can stores
+
+
+12. Give examples of primitive data types.
+Ans - primitive datatypes are int,float,double,char,long,boolen,byte,short
+
+
+13. What is a variable?
+Ans- a variable is a container that stores the data
+
+14. How do you declare a variable in Java?
+Ans - int a= 10;    //variable declare.
+
+15. What is the difference between int and float?
+Ans - int is used to store whole numbers.ex-10.
+      float is used to store  the decima numbers. ex-10.5
+      
+16. What is type casting?
+Ans - type casting is used to convert one datatype into other
+
+
+17. What is the default value of int?
+Ans - default value of int is 0
+
+
+18. What is a keyword in Java?
+Ans - keywords are the reserved words ,we cannot use that keywords as variables names
+
+19. Can we use reserved keywords as variable names?
+Ans - NO
+
+
+20. What is the difference between = and ==?
+Ans - = is an assignment operator and == is used to comparison
+
+
+21. What is an if statement?
+Ans - if statement is to check the condition and execute the code if it is true
+
+
+22. Difference between if and switch?
+Ans - if - that works with conditon (<,>,) and switch works with fixed values
+
+
+23. What is a loop?
+Ans - a loop is used to repeat a block of code
+
+
+24. Types of loops in Java?
+Ans - while loop,do-while loop, for loop
+
+
+25. Difference between for loop and while loop?
+Ans - for loop is used when the the number of iteration is known and while loop is used when  condition base repetition happens
+
+
+26. What is break statement?
+Ans - break statement is used to exit the loop or switch
+
+
+27. What is continue statement?
+Ans- continues is used to skip the current iteration and moves to next
+
+
+28. What will happen if we don’t write the main method?
+Ans- if we don’t write the main method then the program will not run
+
+
+29. Can we run a Java program without class?
+Ans - NO,the program is in the class
+
+
+30. What happens if we don’t compile a Java program?
+Ans - it will not run because jvm execute compiled bytecode
+
+
+31. Can a variable change its data type?
+Ans -NO once declared ,type cannot change
+
+
+32. What is the size of int in Java?
+Ans - 4 byte(32 bits)
+
+
+33. Why Java does not support pointers directly?
+Ans - for security and simplicity ,java hides pointers to avoid misuse.
